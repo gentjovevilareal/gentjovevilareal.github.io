@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://gentjovevilareal.github.io/sitemap.xml
