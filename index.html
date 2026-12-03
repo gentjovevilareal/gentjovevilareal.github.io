@@ -181,6 +181,7 @@ actgentjovevilareal@gmail.com</a>
 <h3 style="margin: 4px 0 6px; font-family: Oswald, sans-serif; font-size: 34px; text-transform: uppercase">Pesadillo</h3>
 <p style="margin: 0 0 12px; font-size: 15px; color: #D8D1C5">Nº 219 · G1 · Núñez del Cuvillo · Colorado</p>
 <p style="margin: 0; font-size: 15px; color: #F4EFE6; border-top: 1px solid #2E2A26; padding-top: 12px"><strong style="color: #C9A45C">Premios:</strong> Mejor salida, Mejor toro en puntas y Mejor toro a bolas (II Gala Taurina de Vila-real)</p>
+<button type="button" class="ver-video" data-video="video/pesadillo.mp4" data-poster="video/pesadillo_poster.jpg" style="margin-top: 16px; min-height: 44px; display: inline-flex; align-items: center; gap: 8px; background: #9E1B14; color: #FFFFFF; border: 0; border-radius: 4px; padding: 0 18px; font-weight: 600; font-size: 15px; font-family: inherit; cursor: pointer"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="#FFFFFF"><path d="M6 4l15 8-15 8z"/></svg>Ver vídeo</button>
 </div>
 </div>
 
@@ -361,6 +362,30 @@ actgentjovevilareal@gmail.com</a>
     go();
     window.addEventListener('load', go);
   }
+}
+</script>
+<div id="video-modal" hidden style="position: fixed; inset: 0; background: rgba(10,9,8,0.92); z-index: 1000; display: flex; align-items: center; justify-content: center; padding: 16px">
+<div style="width: 100%; max-width: 960px">
+<div style="display: flex; justify-content: flex-end; margin-bottom: 8px"><button type="button" id="video-cerrar" aria-label="Cerrar vídeo" style="min-height: 44px; min-width: 44px; background: transparent; color: #FFFFFF; border: 1px solid #FFFFFF; border-radius: 4px; font-size: 15px; font-weight: 600; font-family: inherit; cursor: pointer; padding: 0 14px">Cerrar ✕</button></div>
+<video id="video-player" controls playsinline preload="none" style="width: 100%; aspect-ratio: 16 / 9; background: #000; border-radius: 6px; display: block"></video>
+</div>
+</div>
+<script>
+{
+  const modal = document.getElementById('video-modal');
+  const player = document.getElementById('video-player');
+  const close = () => { player.pause(); modal.hidden = true; modal.style.display = 'none'; };
+  modal.style.display = 'none';
+  for (const b of document.querySelectorAll('.ver-video')) {
+    b.addEventListener('click', () => {
+      player.src = b.dataset.video; player.poster = b.dataset.poster || '';
+      modal.hidden = false; modal.style.display = 'flex';
+      try { player.play(); } catch (e) {}
+    });
+  }
+  document.getElementById('video-cerrar').addEventListener('click', close);
+  modal.addEventListener('click', (e) => { if (e.target === modal) close(); });
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && !modal.hidden) close(); });
 }
 </script>
 </body>
