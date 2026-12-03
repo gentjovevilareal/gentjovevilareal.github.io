@@ -25,7 +25,7 @@ a{color:#161412}a:hover{color:#9E1B14}
 </style>
 <style>:root{color-scheme:light}html{scroll-behavior:smooth}*{box-sizing:border-box}img{max-width:100%}.post-rifa{display:none}.rifa-only{display:contents}.post-rifa.on{display:contents}.poster-extra{display:none}h1,h2,h3{overflow-wrap:break-word}@media(max-width:600px){h1{font-size:50px!important}h2{font-size:34px!important}}.show-all .poster-extra{display:block}</style>
 </head>
-<body>
+<body id="top">
 
 <div style="font-family: Inter, system-ui, sans-serif; color: #161412; background: #F4EFE6; min-height: 100vh">
 
@@ -36,6 +36,7 @@ a{color:#161412}a:hover{color:#9E1B14}
 <div style="font-family: Oswald, sans-serif; font-weight: 700; font-size: 22px; letter-spacing: 1px; text-transform: uppercase; line-height: 1.1">ACT Gent Jove<br><span style="font-weight: 500; font-size: 15px; color: #C9A45C; letter-spacing: 3px">Vila-real</span></div>
 </div>
 <nav aria-label="Menú principal" style="display: flex; flex-wrap: wrap; gap: 20px 24px; font-size: 15px; font-weight: 500">
+<a href="#top" style="color: #F4EFE6; text-decoration: none">Inicio</a>
 <a href="#noticias" style="color: #F4EFE6; text-decoration: none">Noticias</a>
 <a href="#conocenos" style="color: #F4EFE6; text-decoration: none">Conócenos</a>
 <a href="#toros" style="color: #F4EFE6; text-decoration: none">Nuestros toros</a>
@@ -386,6 +387,17 @@ actgentjovevilareal@gmail.com</a>
   document.getElementById('video-cerrar').addEventListener('click', close);
   modal.addEventListener('click', (e) => { if (e.target === modal) close(); });
   document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && !modal.hidden) close(); });
+}
+</script>
+<a href="#top" id="subir" aria-label="Volver arriba" style="position: fixed; right: 16px; bottom: 16px; z-index: 900; display: none; align-items: center; gap: 6px; min-height: 44px; padding: 0 16px; background: #161412; color: #F4EFE6; border: 1px solid #C9A45C; border-radius: 999px; text-decoration: none; font-family: Inter, system-ui, sans-serif; font-weight: 600; font-size: 14px; box-shadow: 0 4px 14px rgba(0,0,0,.3)"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#C9A45C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg>Inicio</a>
+<script>
+{
+  const up = document.getElementById('subir');
+  const show = () => { up.style.display = window.scrollY > 600 ? 'inline-flex' : 'none'; };
+  window.addEventListener('scroll', show, { passive: true }); show();
+  for (const a of document.querySelectorAll('a[href="#top"]')) {
+    a.addEventListener('click', (e) => { e.preventDefault(); window.scrollTo({ top: 0, behavior: 'smooth' }); });
+  }
 }
 </script>
 </body>

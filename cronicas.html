@@ -59,7 +59,7 @@ a{color:#161412}a:hover{color:#9E1B14}
 
 </div>
 <div style="margin-top: 28px">
-<p style="margin: 0 0 12px; font-family: Oswald, sans-serif; font-size: 22px; text-transform: uppercase">El vídeo de la capea</p>
+<p style="margin: 0 0 12px; font-family: Oswald, sans-serif; font-size: 22px; text-transform: uppercase">Vídeo resumen de la capea</p>
 <video controls playsinline preload="metadata" poster="video/capea_poster.jpg" style="width: 100%; max-width: 420px; aspect-ratio: 9 / 16; margin: 0 auto; border-radius: 6px; background: #161412; display: block">
 <source src="video/capea.mp4" type="video/mp4">
 </video>
@@ -199,6 +199,17 @@ a{color:#161412}a:hover{color:#9E1B14}
   // Al volver al inicio, la portada recupera el punto donde estabas
   for (const a of document.querySelectorAll('a[href^="index.html"]')) {
     a.addEventListener('click', () => { try { sessionStorage.setItem('gj-return', '1'); } catch (err) {} });
+  }
+}
+</script>
+<a href="#top" id="subir" aria-label="Volver arriba" style="position: fixed; right: 16px; bottom: 16px; z-index: 900; display: none; align-items: center; gap: 6px; min-height: 44px; padding: 0 16px; background: #161412; color: #F4EFE6; border: 1px solid #C9A45C; border-radius: 999px; text-decoration: none; font-family: Inter, system-ui, sans-serif; font-weight: 600; font-size: 14px; box-shadow: 0 4px 14px rgba(0,0,0,.3)"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#C9A45C" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg>Inicio</a>
+<script>
+{
+  const up = document.getElementById('subir');
+  const show = () => { up.style.display = window.scrollY > 600 ? 'inline-flex' : 'none'; };
+  window.addEventListener('scroll', show, { passive: true }); show();
+  for (const a of document.querySelectorAll('a[href="#top"]')) {
+    a.addEventListener('click', (e) => { e.preventDefault(); window.scrollTo({ top: 0, behavior: 'smooth' }); });
   }
 }
 </script>
