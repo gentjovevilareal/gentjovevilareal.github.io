@@ -16,7 +16,6 @@ Uso:  python3 tools/validate_skills.py [ruta_a_skills]
 Sale con código 1 si hay errores.
 """
 import pathlib
-import py_compile
 import re
 import sys
 
@@ -103,9 +102,9 @@ def main():
                     errors.append(f"{rel}/{md.relative_to(sk)}: ruta inexistente -> {t}")
         for py in sk.rglob("*.py"):
             try:
-                py_compile.compile(str(py), doraise=True, cfile="/dev/null")
-            except py_compile.PyCompileError as e:
-                errors.append(f"{rel}/{py.relative_to(sk)}: no compila: {e.msg}")
+                compile(py.read_text(encoding="utf-8"), str(py), "exec")
+            except SyntaxError as e:
+                errors.append(f"{rel}/{py.relative_to(sk)}: no compila: {e}")
         if not (sk / "references").is_dir():
             warnings.append(f"{rel}: sin carpeta references/")
     print(f"Skills encontradas: {len(skills)}")
