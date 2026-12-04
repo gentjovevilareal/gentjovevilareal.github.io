@@ -1,0 +1,13 @@
+# Bibliografía
+
+- Alfredson, H., Pietilä, T., Jonsson, P., & Lorentzon, R. (1998). Heavy-load eccentric calf muscle training for the treatment of chronic Achilles tendinosis. *The American Journal of Sports Medicine, 26*(3), 360–366.
+- Beyer, R., Kongsgaard, M., Hougs Kjær, B., et al. (2015). Heavy slow resistance versus eccentric training as treatment for Achilles tendinopathy: a randomized controlled trial. *The American Journal of Sports Medicine, 43*(7), 1704–1711.
+- Cook, J. L., & Purdam, C. R. (2009). Is tendon pathology a continuum? A pathology model to explain the clinical presentation of load-induced tendinopathy. *British Journal of Sports Medicine, 43*(6), 409–416.
+- Coombes, B. K., Bisset, L., & Vicenzino, B. (2010). Efficacy and safety of corticosteroid injections and other injections for management of tendinopathy: a systematic review of randomised controlled trials. *The Lancet, 376*(9754), 1751–1767.
+- Jonsson, P., Alfredson, H., Sunding, K., Fahlström, M., & Cook, J. (2008). New regimen for eccentric calf-muscle training in patients with chronic insertional Achilles tendinopathy: results of a pilot study. *British Journal of Sports Medicine, 42*(9), 746–749.
+- Kongsgaard, M., Kovanen, V., Aagaard, P., et al. (2009). Corticosteroid injections, eccentric decline squat training and heavy slow resistance training in patellar tendinopathy. *Scandinavian Journal of Medicine & Science in Sports, 19*(6), 790–802.
+- Malliaras, P., Barton, C. J., Reeves, N. D., & Langberg, H. (2013). Achilles and patellar tendinopathy loading programmes: a systematic review comparing clinical outcomes and identifying potential mechanisms for effectiveness. *Sports Medicine, 43*(4), 267–286.
+- Mellor, R., Bennell, K., Grimaldi, A., et al. (2018). Education plus exercise versus corticosteroid injection use versus a wait and see approach on global outcome and pain from gluteal tendinopathy: prospective, single blinded, randomised clinical trial. *BMJ, 361*, k1662.
+- Rio, E., Kidgell, D., Purdam, C., et al. (2015). Isometric exercise induces analgesia and reduces inhibition in patellar tendinopathy. *British Journal of Sports Medicine, 49*(19), 1277–1283.
+- Silbernagel, K. G., Thomeé, R., Eriksson, B. I., & Karlsson, J. (2007). Continued sports activity, using a pain-monitoring model, during rehabilitation in patients with Achilles tendinopathy: a randomized controlled study. *The American Journal of Sports Medicine, 35*(6), 897–906.
+- Scott, A., Squier, K., Alfredson, H., et al. (2020). ICON 2019: International Scientific Tendinopathy Symposium Consensus: clinical terminology. *British Journal of Sports Medicine, 54*(5), 260–262.
