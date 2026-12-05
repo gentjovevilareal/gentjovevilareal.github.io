@@ -1,0 +1,9 @@
+{
+  "pregunta": "En futbolistas, ¿el ejercicio nórdico reduce las lesiones de isquiotibiales frente a no intervenir?",
+  "conceptos": {
+    "P": {"mesh": ["Soccer"], "texto": ["soccer", "football*"]},
+    "I": {"mesh": ["Resistance Training"], "texto": ["nordic*", "eccentric*"]},
+    "O": {"mesh": ["Hamstring Muscles"], "texto": ["hamstring*", "\"biceps femoris\""]}
+  },
+  "filtro_fecha": "2010:3000"
+}
