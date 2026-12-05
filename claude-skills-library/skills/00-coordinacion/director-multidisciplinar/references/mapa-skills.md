@@ -105,9 +105,14 @@ Formato: `nombre-skill` — función · señales de activación.
 - `contabilidad-pgc` — contabilidad financiera (PGC) y de costes.
 - `finanzas-analisis-presupuestos` — finanzas, análisis de balances, presupuestos.
 - `fiscalidad-gestion-administrativa` — fiscalidad española y gestión administrativa.
-- `emprendimiento-modelos-negocio` — creación de empresas, modelos de negocio, investigación de mercados.
+- `emprendimiento-modelos-negocio` — creación de empresas, modelos de negocio, plan de empresa.
+- `estudio-mercado-competencia` — tamaño de mercado, competidores, precios, encuestas y validación de ideas · "¿hay mercado para…?".
 - `marketing-digital-branding` — marketing digital, branding, comercio electrónico.
 - `copywriting-ventas-crm` — copywriting, ventas, gestión de clientes y CRM.
+- `redes-sociales-instagram` — estrategia de contenidos, calendario, reels y carruseles, métricas de Instagram, TikTok y otras redes · "crecer en Instagram".
+- `infoproductos-cursos-online` — crear, empaquetar y vender cursos, planes y membresías online · "quiero vender un curso".
+- `entrenador-online-servicios` — montar y gestionar un servicio de entrenamiento o readaptación online/presencial · "entrenar clientes online".
+- `legal-proteccion-datos` — RGPD (incluidos menores), consentimientos, derechos de imagen, contratos básicos, con verificación profesional.
 - `gestion-proyectos` — gestión de proyectos y tareas.
 - `recursos-humanos` — selección, gestión de personas, legislación laboral básica.
 
@@ -120,6 +125,8 @@ Formato: `nombre-skill` — función · señales de activación.
 - `automatizacion-nocode` — automatización de procesos, no-code/low-code.
 - `testing-calidad` — testing y control de calidad.
 - `ciberseguridad` — seguridad defensiva de aplicaciones y datos.
+- `creador-apps-mvp` — de la idea a una app publicada para personas que no programan · "quiero crear una app".
+- `seo-posicionamiento-web` — SEO técnico y de contenidos, palabras clave, auditoría web.
 - `ia-aplicada-agentes` — IA aplicada, ingeniería de prompts, agentes e integraciones.
 - `python-datos-deporte` — Python, análisis y visualización de datos para investigación y deporte.
 
@@ -128,7 +135,14 @@ Formato: `nombre-skill` — función · señales de activación.
 - `diseno-presentaciones` — diseño visual de presentaciones.
 - `recursos-entrenadores-fichas` — fichas de ejercicios, recursos e informes para entrenadores.
 - `notion-gestion-conocimiento` — Notion, organización del conocimiento y gestión documental.
+- `video-youtube-contenido` — guiones, edición, miniaturas y títulos para YouTube y vídeo corto.
 
 ## 16 Datos deportivos
 - `analisis-rendimiento-futbol` — estadística y métricas de rendimiento futbolístico (eventos, xG, tracking).
 - `dashboards-informes-deportivos` — dashboards (Power BI, Excel), visualización e informes individuales y colectivos.
+- `analisis-video-deportivo` — captura, etiquetado y edición de vídeo de partidos y entrenamientos (LongoMatch, Nacsport, Hudl, alternativas gratuitas).
+
+## 17 Carrera y desarrollo profesional
+- `empleo-marca-personal` — CV, LinkedIn, portfolio, entrevistas y búsqueda de empleo en deporte y salud.
+- `ingles-cientifico` — lectura y escritura científica en inglés, vocabulario técnico, preparación de exámenes de nivel.
+- `finanzas-personales` — presupuesto, ahorro, deudas y conceptos de inversión con fines educativos.

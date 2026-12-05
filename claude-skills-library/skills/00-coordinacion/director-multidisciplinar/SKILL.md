@@ -48,7 +48,7 @@ Si la consulta es claramente de una sola especialidad, deja que actúe esa Skill
 - Si una Skill necesaria no está instalada, aplica su disciplina con rigor e indícalo.
 
 ## Recursos
-- `references/mapa-skills.md` — las 97 Skills de la biblioteca, por categoría, con su función y señales de activación.
+- `references/mapa-skills.md` — todas las Skills de la biblioteca, por categoría, con su función y señales de activación.
 - `references/recetas-coordinacion.md` — recetas detalladas para los proyectos multidisciplinares más frecuentes.
 - `references/control-calidad.md` — checklist de integridad, rigor y límites.
 - `templates/plan-multidisciplinar.md` — plantilla de entregable integrado.
