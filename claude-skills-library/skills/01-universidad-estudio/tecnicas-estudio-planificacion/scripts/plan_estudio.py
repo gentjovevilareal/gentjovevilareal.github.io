@@ -18,9 +18,9 @@ REPASOS = (1, 3, 7, 14)
 
 
 def main():
-    if len(sys.argv) < 2:
+    if len(sys.argv) < 2 or sys.argv[1] in ("-h", "--help"):
         print(__doc__)
-        sys.exit(1)
+        sys.exit(0 if len(sys.argv) >= 2 else 1)
     p = json.load(open(sys.argv[1], encoding="utf-8"))
     ini = date.fromisoformat(p["inicio"])
     cap = p["horas_por_dia"]

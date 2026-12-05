@@ -39,9 +39,9 @@ def lsi(t):
 
 
 def main():
-    if len(sys.argv) < 2:
+    if len(sys.argv) < 2 or sys.argv[1] in ("-h", "--help"):
         print(__doc__)
-        sys.exit(1)
+        sys.exit(0 if len(sys.argv) >= 2 else 1)
     if sys.argv[1] == "--ejemplo":
         print(json.dumps(EJEMPLO, ensure_ascii=False, indent=2))
         return

@@ -11,6 +11,8 @@ Comprueba para cada carpeta que contenga SKILL.md:
   - Todos los enlaces relativos Markdown y rutas `references/...`, `templates/...`,
     `scripts/...` citadas en SKILL.md existen dentro de la Skill.
   - Los scripts .py compilan.
+  - Referencias cruzadas: todo nombre con guiones entre comillas invertidas que
+    parezca un nombre de Skill (p. ej. `lesiones-musculares`) existe en la biblioteca.
 
 Uso:  python3 tools/validate_skills.py [ruta_a_skills]
 Sale con código 1 si hay errores.
@@ -23,6 +25,8 @@ ROOT = pathlib.Path(sys.argv[1]) if len(sys.argv) > 1 else pathlib.Path(__file__
 NAME_RE = re.compile(r"^[a-z0-9]+(-[a-z0-9]+)*$")
 RESERVED = ("anthropic", "claude")
 LINK_RE = re.compile(r"\]\(([^)#\s]+)(?:#[^)]*)?\)")
+SKILLREF_RE = re.compile(r"`([a-z0-9]+(?:-[a-z0-9]+)+)`")
+PLACEHOLDERS = {"nombre-skill"}
 PATH_RE = re.compile(r"`((?:references|templates|scripts|assets)/[^`\s]+)`")
 
 
@@ -107,6 +111,12 @@ def main():
                 errors.append(f"{rel}/{py.relative_to(sk)}: no compila: {e}")
         if not (sk / "references").is_dir():
             warnings.append(f"{rel}: sin carpeta references/")
+    # Referencias cruzadas entre Skills
+    for sk in skills:
+        for md in sk.rglob("*.md"):
+            for ref in set(SKILLREF_RE.findall(md.read_text(encoding="utf-8"))):
+                if ref not in names and ref not in PLACEHOLDERS:
+                    errors.append(f"{sk.relative_to(ROOT)}/{md.relative_to(sk)}: cita una Skill inexistente -> {ref}")
     print(f"Skills encontradas: {len(skills)}")
     for w in warnings:
         print("AVISO:", w)
