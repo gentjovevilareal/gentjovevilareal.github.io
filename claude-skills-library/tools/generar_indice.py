@@ -27,6 +27,7 @@ TITULOS = {
     "15-diseno-productividad": "15 · Diseño y productividad",
     "16-datos-deportivos": "16 · Datos deportivos",
     "17-carrera-profesional": "17 · Carrera y desarrollo profesional",
+    "18-pesca": "18 · Pesca",
 }
 
 

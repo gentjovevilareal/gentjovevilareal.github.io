@@ -146,3 +146,10 @@ Formato: `nombre-skill` — función · señales de activación.
 - `empleo-marca-personal` — CV, LinkedIn, portfolio, entrevistas y búsqueda de empleo en deporte y salud.
 - `ingles-cientifico` — lectura y escritura científica en inglés, vocabulario técnico, preparación de exámenes de nivel.
 - `finanzas-personales` — presupuesto, ahorro, deudas y conceptos de inversión con fines educativos.
+
+## 18 Pesca
+- `surfcasting-experto` — surfcasting en las costas españolas (con guía de la costa de Castellón): equipo, montajes, lectura de playa, estrategia y ficha de jornada.
+- `meteorologia-marina-pesca` — viento, oleaje, mareas, luna y presión para decidir si es seguro y favorable pescar; script de condiciones y mareas.
+- `especies-temporada-costa` — especies por zona y temporada, identificación, horas, cebos y tallas orientativas.
+- `cebos-pesca-mar` — elección, encebado y conservación de cebos para pesca en el mar.
+- `normativa-pesca-recreativa` — licencias, tallas, cupos, zonas prohibidas y dónde verificarlo.

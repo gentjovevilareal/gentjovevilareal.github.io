@@ -103,6 +103,6 @@
 | P2 | 04 Anatomía · 05 Fisiología · 06 Biomecánica · 11 Fisioterapia · 12 Nutrición · 16 Datos deportivos | Conocimiento de soporte |
 | P3 | 13 Negocios · 14 Programación e IA · 15 Diseño y productividad | Áreas transversales |
 
-## 4. Catálogo final (109 Skills; ampliado con 12 Skills de negocio digital, creación y carrera profesional)
+## 4. Catálogo final (114 Skills; ampliado con 12 Skills de negocio digital, creación y carrera profesional y 5 de pesca)
 
 Ver `INDICE.md` para la descripción de cada una. Estado: ✅ construida y validada.

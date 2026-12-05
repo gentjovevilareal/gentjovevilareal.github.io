@@ -1,11 +1,12 @@
 # Biblioteca de Agent Skills en español
 
-**109 Skills** profesionales para Claude, agrupadas en 18 bloques:
+**114 Skills** profesionales para Claude, agrupadas en 19 bloques:
 - Estudio universitario, TFG/TFM e investigación científica.
 - Anatomía, fisiología y biomecánica.
 - Fútbol, preparación física, lesiones y readaptación, ejercicio terapéutico y fisioterapia.
 - Nutrición y datos deportivos.
 - Negocios, marketing, redes sociales, legal, programación e IA, diseño y carrera profesional.
+- Pesca desde costa (surfcasting): meteorología marina, especies, cebos y normativa.
 
 Una Skill maestra, `director-multidisciplinar`, coordina las demás cuando una petición mezcla varias áreas.
 
@@ -50,7 +51,7 @@ Si quieres que las Skills solo estén disponibles en una carpeta de trabajo, des
 
 ### Claude.ai (chat web o app)
 
-Las Skills se suben una a una en **Ajustes → Capacidades → Skills**, cada una como un ZIP independiente. Para generar los 109 ZIP desde este repositorio:
+Las Skills se suben una a una en **Ajustes → Capacidades → Skills**, cada una como un ZIP independiente. Para generar los 114 ZIP desde este repositorio:
 
 ```bash
 claude-skills-library/tools/build_download.sh --claude-ai   # deja los ZIP en claude-skills-library/dist/claude-ai/
@@ -81,6 +82,7 @@ Solo necesitan Python 3. Dos scripts usan librerías adicionales y se indica cu�
 | `python-datos-deporte` | `resumen_cargas.py` | Resumen semanal de cargas y gráfico (requiere pandas; matplotlib para el gráfico) |
 | `finanzas-analisis-presupuestos` | `finanzas.py` | VAN, TIR, payback y cuadro de préstamo |
 | `finanzas-personales` | `interes_compuesto.py` | Interés compuesto y aportación para un objetivo |
+| `meteorologia-marina-pesca` | `condiciones_mar.py` | Beaufort, Douglas, energía del oleaje y altura de marea a una hora |
 
 ## Dependencias externas y alternativas
 

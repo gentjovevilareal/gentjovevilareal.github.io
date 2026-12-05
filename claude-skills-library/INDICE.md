@@ -1,6 +1,6 @@
 # Índice de la biblioteca de Agent Skills
 
-**109 Skills** en 18 bloques. Cada Skill es una carpeta independiente con `SKILL.md` (instrucciones y cuándo se activa), `references/` (conocimiento detallado) y, cuando aporta, `templates/` (plantillas) y `scripts/` (herramientas en Python).
+**114 Skills** en 19 bloques. Cada Skill es una carpeta independiente con `SKILL.md` (instrucciones y cuándo se activa), `references/` (conocimiento detallado) y, cuando aporta, `templates/` (plantillas) y `scripts/` (herramientas en Python).
 
 Leyenda: 🧰 incluye scripts · 📄 incluye plantillas.
 
@@ -202,3 +202,13 @@ Leyenda: 🧰 incluye scripts · 📄 incluye plantillas.
 | [`empleo-marca-personal`](skills/17-carrera-profesional/empleo-marca-personal/SKILL.md) | Orientador profesional y de marca personal para estudiantes y profesionales del deporte, la salud y la educación (CAFyD, fisioterapia, readaptación, preparación física, entrenadores, nutrición, psicología deportiva) y otros sectores. | 📄 |
 | [`finanzas-personales`](skills/17-carrera-profesional/finanzas-personales/SKILL.md) | Educador en finanzas personales para estudiantes, jóvenes profesionales y autónomos. | 🧰 |
 | [`ingles-cientifico`](skills/17-carrera-profesional/ingles-cientifico/SKILL.md) | Profesor de inglés científico y profesional para ciencias de la salud y del deporte. |  |
+
+## 18 · Pesca
+
+| Skill | Qué hace | Extras |
+|---|---|---|
+| [`cebos-pesca-mar`](skills/18-pesca/cebos-pesca-mar/SKILL.md) | Experto en cebos para la pesca en el mar desde costa (surfcasting, roca, espigón): gusanas (coreano, americano, tita, gusana de sangre, rosca), moluscos (navaja, almeja, mejillón, lapa), crustáceos (cangrejo, cangrejo en muda, gamba, quisquilla), peces y cefalópodos (sardina, caballa, calamar, choco), masillas y señuelos. |  |
+| [`especies-temporada-costa`](skills/18-pesca/especies-temporada-costa/SKILL.md) | Experto en especies de pesca desde costa en España (surfcasting, roca y espigón) por zona y temporada: Mediterráneo (con detalle de la costa de Castellón y la Comunitat Valenciana), Estrecho y Atlántico sur, Galicia y Cantábrico, y Canarias. |  |
+| [`meteorologia-marina-pesca`](skills/18-pesca/meteorologia-marina-pesca/SKILL.md) | Intérprete de meteorología marina para la pesca desde costa y embarcación en España. | 🧰 |
+| [`normativa-pesca-recreativa`](skills/18-pesca/normativa-pesca-recreativa/SKILL.md) | Orientador sobre la normativa de pesca marítima recreativa en España desde costa y embarcación: reparto entre aguas exteriores (Estado, Real Decreto 347/2011) y aguas interiores (comunidades autónomas), licencias autonómicas (con detalle de la Comunitat Valenciana), tallas mínimas, cupos, especies protegidas o con limitaciones (lubina, atún rojo, rayas, especies sometidas a declaración), vedas, zonas prohibidas (reservas marinas, puertos, playas con bañistas, espacios naturales), artes permitidos, marcado de capturas y prohibición de venta. |  |
+| [`surfcasting-experto`](skills/18-pesca/surfcasting-experto/SKILL.md) | Experto en pesca de surfcasting (lance pesado desde playa) en las costas españolas. | 📄 |
