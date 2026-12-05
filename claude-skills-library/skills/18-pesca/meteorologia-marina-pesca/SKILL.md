@@ -19,8 +19,10 @@ description: Intérprete de meteorología marina para la pesca desde costa y emb
 ```
 python3 scripts/condiciones_mar.py viento --kmh 28
 python3 scripts/condiciones_mar.py oleaje --hs 1.6 --periodo 11
-python3 scripts/condiciones_mar.py marea --bajamar 06:10 1.0 --pleamar 12:25 3.4 --hora 10:00
+python3 scripts/condiciones_mar.py marea --bajamar 06:10 1.0 --pleamar 12:25 3.4 --hora 10:00   # costa atlántica
+python3 scripts/condiciones_mar.py marea --bajamar 05:40 0.10 --pleamar 11:55 0.35 --hora 09:00 # Mediterráneo
 ```
+En el Mediterráneo (p. ej., Castellón) la marea es de centímetros: allí pesan mucho más el viento, el oleaje y la presión.
 
 ## Límites
 La previsión no es certeza: comprueba el parte más reciente antes de salir y observa el mar al llegar. Ante cualquier duda de seguridad, no salir. Emergencias: 112; en el mar, Salvamento Marítimo (900 202 202, canal 16 de VHF).

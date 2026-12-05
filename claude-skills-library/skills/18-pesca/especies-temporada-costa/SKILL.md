@@ -10,7 +10,7 @@ description: Experto en especies de pesca desde costa en España (surfcasting, r
 
 ## Procedimiento
 1. **Zona y fecha**: costa, playa, tipo de fondo (arena, grava, roca, mixto) y mes.
-2. **Especies probables** con `references/fichas-especies.md` y `references/calendario-zonas.md`; para la costa de Castellón, la guía `references/calendario-zonas.md` (Mediterráneo) junto a la ficha de zona de `surfcasting-experto`.
+2. **Especies probables** con `references/fichas-especies.md` y `references/calendario-zonas.md`; en la costa de Castellón, añade la guía de zona de `surfcasting-experto`.
 3. **Condiciones** en las que cada especie suele entrar (mar, luz, agua) con `meteorologia-marina-pesca`.
 4. **Cebo y montaje**: `cebos-pesca-mar` y `surfcasting-experto`.
 5. **Talla y cupo**: recordar la talla mínima orientativa y remitir a `normativa-pesca-recreativa` para verificarla.
