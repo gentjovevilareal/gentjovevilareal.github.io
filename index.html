@@ -203,7 +203,7 @@ a{color:#161412}a:hover{color:#9E1B14}
 <a href="https://www.instagram.com/gentjovevilareal/" target="_blank" rel="noopener noreferrer" style="display: flex; align-items: center; justify-content: center; gap: 10px; min-height: 48px; background: #FFFFFF; color: #9E1B14; text-decoration: none; font-weight: 600; border-radius: 4px; padding: 0 16px">
 <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#9E1B14" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.6" fill="#9E1B14"/></svg>
 Escríbenos a @gentjovevilareal</a>
-<a href="mailto:actgentjovevilareal@gmail.com?subject=Patrocinio%20Gent%20Jove" style="display: flex; align-items: center; justify-content: center; gap: 10px; min-height: 48px; border: 1px solid #FFFFFF; color: #FFFFFF; text-decoration: none; font-weight: 600; border-radius: 4px; padding: 0 16px">
+<a href="mailto:actgentjovevilareal@gmail.com?subject=Patrocinio%20Gent%20Jove" class="copiar-correo" title="Pulsa para copiar el correo" style="display: flex; align-items: center; justify-content: center; gap: 10px; min-height: 48px; border: 1px solid #FFFFFF; color: #FFFFFF; text-decoration: none; font-weight: 600; border-radius: 4px; padding: 0 16px">
 <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>
 actgentjovevilareal@gmail.com</a>
 </div>
@@ -381,7 +381,7 @@ actgentjovevilareal@gmail.com</a>
 <div style="font-size: 15px; line-height: 1.8">
 <p style="margin: 0 0 6px; font-family: Oswald, sans-serif; font-size: 22px; color: #F4EFE6; text-transform: uppercase">Contáctanos</p>
 <p style="margin: 0">Instagram: <a href="https://www.instagram.com/gentjovevilareal/" target="_blank" rel="noopener noreferrer" style="color: #F4EFE6">@gentjovevilareal</a></p>
-<p style="margin: 0">Email: <a href="mailto:actgentjovevilareal@gmail.com" style="color: #F4EFE6">actgentjovevilareal@gmail.com</a></p>
+<p style="margin: 0">Email: <a href="mailto:actgentjovevilareal@gmail.com" class="copiar-correo" title="Pulsa para copiar el correo" style="color: #F4EFE6">actgentjovevilareal@gmail.com</a></p>
 </div>
 </div>
 </footer>
@@ -475,5 +475,36 @@ actgentjovevilareal@gmail.com</a>
 }
 </script>
 <script data-goatcounter="https://gentjovevila-real.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+<div id="aviso-copiado" role="status" aria-live="polite" style="position: fixed; left: 50%; bottom: 28px; transform: translate(-50%, 20px); opacity: 0; pointer-events: none; transition: opacity .2s, transform .2s; background: #161412; color: #F4EFE6; padding: 14px 22px; border-radius: 6px; font-weight: 600; font-size: 15px; box-shadow: 0 8px 24px rgba(0,0,0,.3); z-index: 9999; max-width: calc(100% - 32px); text-align: center"></div>
+<script>
+{
+  const correo = 'actgentjovevilareal@gmail.com';
+  const aviso = document.getElementById('aviso-copiado');
+  let t;
+  const mostrar = (txt) => {
+    aviso.textContent = txt;
+    aviso.style.opacity = '1'; aviso.style.transform = 'translate(-50%, 0)';
+    clearTimeout(t);
+    t = setTimeout(() => { aviso.style.opacity = '0'; aviso.style.transform = 'translate(-50%, 20px)'; }, 2600);
+  };
+  const copiar = async () => {
+    try { await navigator.clipboard.writeText(correo); return true; } catch (e) {
+      const ta = document.createElement('textarea'); ta.value = correo; ta.style.position = 'fixed'; ta.style.opacity = '0';
+      document.body.appendChild(ta); ta.select();
+      let ok = false; try { ok = document.execCommand('copy'); } catch (e2) {}
+      ta.remove(); return ok;
+    }
+  };
+  const esOrdenador = window.matchMedia('(hover: hover) and (pointer: fine)').matches;
+  document.querySelectorAll('.copiar-correo').forEach((a) => {
+    a.addEventListener('click', async (ev) => {
+      if (!esOrdenador) return; /* en el móvil abre la app de correo */
+      ev.preventDefault();
+      const ok = await copiar();
+      mostrar(ok ? '✓ Correo copiado: ' + correo : 'Nuestro correo: ' + correo);
+    });
+  });
+}
+</script>
 </body>
 </html>
