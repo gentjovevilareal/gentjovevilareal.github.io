@@ -147,7 +147,15 @@ a{color:#161412}a:hover{color:#9E1B14}
 </div>
 </div>
 
-<h3 style="margin: 0 0 18px; font-family: Oswald, sans-serif; font-size: 32px; text-transform: uppercase">Tarifas 2027</h3>
+<div style="background: #161412; color: #F4EFE6; border-radius: 6px; border-top: 4px solid #C9A45C; padding: 28px; margin-bottom: 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px">
+<div style="flex: 1 1 320px; min-width: 0">
+<h3 style="margin: 0 0 6px; font-family: Oswald, sans-serif; font-size: 34px; text-transform: uppercase; line-height: 1.05">Tarifas 2027</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.5; color: #D8D1C5">Precios desde 30 €, patrocinadores principales y cómo salir junto al toro.</p>
+</div>
+<button type="button" id="tarifas-btn" class="btn-leer" aria-expanded="false" aria-controls="tarifas-mas" style="flex: 0 1 auto; min-height: 56px; background: #9E1B14; color: #FFFFFF; border: 0; padding: 0 34px; font-family: Oswald, sans-serif; font-weight: 700; font-size: 20px; letter-spacing: 1px; text-transform: uppercase; border-radius: 4px; cursor: pointer; box-shadow: 0 6px 18px rgba(158,27,20,.45)">Leer más ↓</button>
+</div>
+<style>.btn-leer{animation:latido 2.2s ease-in-out infinite}.btn-leer:hover{background:#B8241B!important}.btn-leer[aria-expanded="true"]{animation:none}@keyframes latido{0%,100%{transform:scale(1)}50%{transform:scale(1.06)}}@media(prefers-reduced-motion:reduce){.btn-leer{animation:none}}@media(max-width:600px){.btn-leer{width:100%}}</style>
+<div id="tarifas-mas" hidden>
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: 20px; margin-bottom: 20px">
 <div style="background: #FFFFFF; border: 1px solid #E2DACC; border-radius: 6px; padding: 24px 26px">
 <p style="margin: 0 0 14px; font-family: Oswald, sans-serif; font-size: 20px; text-transform: uppercase; letter-spacing: 1px">Solo toro o solo discomóvil</p>
@@ -156,7 +164,7 @@ a{color:#161412}a:hover{color:#9E1B14}
 <div style="display: flex; justify-content: space-between; gap: 12px; padding: 10px 0"><span>Logo grande <em style="color: #9E1B14; font-size: 14px">+ pañuelo</em></span><strong>100 €</strong></div>
 </div>
 <div style="background: #FFFFFF; border: 1px solid #E2DACC; border-radius: 6px; padding: 24px 26px">
-<p style="margin: 0 0 14px; font-family: Oswald, sans-serif; font-size: 20px; text-transform: uppercase; letter-spacing: 1px">Toro + discomóvil <span style="font-family: Inter, sans-serif; font-size: 13px; letter-spacing: 0; text-transform: none; color: #9E1B14; font-weight: 600">· sale más barato</span></p>
+<p style="margin: 0 0 14px; font-family: Oswald, sans-serif; font-size: 20px; text-transform: uppercase; letter-spacing: 1px">Toro + discomóvil</p>
 <div style="display: flex; justify-content: space-between; padding: 10px 0; border-bottom: 1px solid #EEE7DA"><span>Logo pequeño en los dos</span><strong>50 €</strong></div>
 <div style="display: flex; justify-content: space-between; padding: 10px 0; border-bottom: 1px solid #EEE7DA"><span>Logo mediano en los dos</span><strong>85 €</strong></div>
 <div style="display: flex; justify-content: space-between; gap: 12px; padding: 10px 0"><span>Logo grande en los dos <em style="color: #9E1B14; font-size: 14px">+ pañuelo + bono bufa</em></span><strong>150 €</strong></div>
@@ -180,11 +188,12 @@ a{color:#161412}a:hover{color:#9E1B14}
 <div style="padding: 22px 26px 26px">
 <p style="margin: 0 0 6px; font-size: 13px; letter-spacing: 3px; text-transform: uppercase; color: #9E1B14; font-weight: 600">Para el que más aporte</p>
 <h3 style="margin: 0 0 10px; font-family: Oswald, sans-serif; font-size: 28px; text-transform: uppercase; line-height: 1.05">Sal junto al toro</h3>
-<p style="margin: 0; font-size: 16px; line-height: 1.6; color: #2E2A26">El patrocinador que más aporte sale en la <strong>presentación del toro</strong>, junto a la ganadería, como hicimos con Pesadillo en 2026. Además: logo el primero y el más grande, 2 pañuelos y consumiciones para la discomóvil.</p>
+<p style="margin: 0; font-size: 16px; line-height: 1.6; color: #2E2A26">El patrocinador que más aporte sale en la <strong>presentación del toro</strong>, junto a la ganadería, como hicimos con Pesadillo en 2026. Además, tu logo será el primero y el más grande, y te llevas 2 pañuelos y consumiciones para la discomóvil.</p>
 </div>
 </div>
 </div>
 
+</div>
 <div style="background: #9E1B14; color: #FFFFFF; border-radius: 6px; padding: 32px 28px; display: flex; flex-wrap: wrap; gap: 24px; align-items: center; justify-content: space-between">
 <div style="flex: 1 1 360px; min-width: 0">
 <h3 style="margin: 0 0 6px; font-family: Oswald, sans-serif; font-size: 30px; text-transform: uppercase">¿Te apuntas?</h3>
@@ -200,6 +209,19 @@ actgentjovevilareal@gmail.com</a>
 </div>
 </div>
 </section>
+<script>
+{
+  const btn = document.getElementById('tarifas-btn');
+  const mas = document.getElementById('tarifas-mas');
+  if (btn && mas) btn.addEventListener('click', () => {
+    const abrir = mas.hidden;
+    mas.hidden = !abrir;
+    btn.setAttribute('aria-expanded', String(abrir));
+    btn.textContent = abrir ? 'Leer menos ↑' : 'Leer más ↓';
+  });
+}
+</script>
+
 
 <section id="conocenos" style="scroll-margin-top: 16px; background: #161412; color: #F4EFE6">
 <div style="max-width: 1180px; margin: 0 auto; padding: 64px 24px; display: flex; flex-wrap: wrap; gap: 48px; align-items: center">
