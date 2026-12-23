@@ -50,16 +50,19 @@ a{color:#161412}a:hover{color:#9E1B14}
 </header>
 
 <!-- Postal de Navidad: se quita sola el 3 de enero de 2027 -->
-<section id="navidad" hidden aria-label="Felicitación de Navidad" style="background: #0C3327">
-<div style="max-width: 1180px; margin: 0 auto; padding: 28px 24px">
-<img data-src="img/navidad_2026.jpg" alt="Gent Jove Vila-real os desea una Feliz Navidad" width="1200" height="1200" style="display: block; width: 100%; max-width: 600px; height: auto; margin: 0 auto; border-radius: 6px">
-</div>
+<section id="navidad" hidden aria-label="Felicitación de Navidad">
+<picture>
+<source media="(min-width: 760px)" data-srcset="img/navidad_2026_ancha.jpg" width="1920" height="900">
+<img data-src="img/navidad_2026.jpg" alt="Gent Jove Vila-real os desea una Feliz Navidad" width="1200" height="1200" style="display: block; width: 100%; height: auto">
+</picture>
 </section>
 <script>
 {
   const NAVIDAD_END = new Date('2027-01-03T00:00:00+01:00').getTime();
   const sec = document.getElementById('navidad');
   if (Date.now() < NAVIDAD_END) {
+    const src = sec.querySelector('source');
+    src.srcset = src.dataset.srcset;
     const img = sec.querySelector('img');
     img.src = img.dataset.src;
     sec.hidden = false;
